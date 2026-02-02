@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>法人向けアルファード運用サービス｜◯◯株式会社</title>
+  <meta name="description" content="社用車を買わずに、アルファードを運用する。法人向け長期パッケージ／空き状況の可視化／羽田・東京・神奈川対応。見積もり・空き確認はこちら。" />
+  <meta name="robots" content="index,follow" />
+
+  <!-- OGP -->
+  <meta property="og:title" content="法人向けアルファード運用サービス｜◯◯株式会社" />
+  <meta property="og:description" content="長期パッケージ／空き状況可視化／羽田・東京・神奈川対応。社用車を買わずに、アルファードを運用する。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=2000&q=70" />
+
+  <!-- Canonical（本番URLに差し替え） -->
+  <link rel="canonical" href="https://example.com/" />
+
+  <!-- Preconnect（Google Fonts） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonts: 見出し=明朝 / 本文=ゴシック -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+
+  <!-- Google Analytics（差し替え用：G-XXXXXXXXXX） -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+
+  <!-- 構造化データ（Organization + WebSite） -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"◯◯株式会社",
+    "url":"https://example.com/",
+    "logo":"https://example.com/assets/logo.png",
+    "contactPoint":[{
+      "@type":"ContactPoint",
+      "telephone":"+81-3-0000-0000",
+      "contactType":"sales",
+      "areaServed":"JP",
+      "availableLanguage":["ja"]
+    }]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"法人向けアルファード運用サービス",
+    "url":"https://example.com/",
+    "potentialAction":{
+      "@type":"SearchAction",
+      "target":"https://example.com/?q={search_term_string}",
+      "query-input":"required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <!-- =========================
+    Skip link（アクセシビリティ）
+  ========================== -->
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- =========================
+    Header / Global Nav
+  ========================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="トップへ">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">◯◯株式会社</span>
+          <span class="brand-sub">Corporate Mobility</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="globalNav">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="sr-only">メニュー</span>
+      </button>
+
+      <nav class="global-nav" id="globalNav" aria-label="グローバルナビゲーション">
+        <ul class="nav-list">
+          <li><a href="#targets">対象</a></li>
+          <li><a href="#problems">サービス利用のメリット</a></li>
+          <li><a href="#plans">プラン</a></li>
+          <li><a href="#availability">空き状況</a></li>
+          <li><a href="#vehicle">車両</a></li>
+          <li><a href="#flow">導入フロー</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-accent btn-sm" href="./contact.html">見積もり・空き確認</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- =========================
+      1. ファーストビュー / Hero
+      - 見出し
+      - 3ベネフィット
+      - CTA（2ボタン）
+      ※動画は使わず静止画 + CSSでリッチ感
+    ========================== -->
+    <section class="hero" aria-label="ファーストビュー">
+      <div class="hero-bg" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">法人向けアルファード専門レンタルサービス</p>
+          <h1 class="hero-title">
+            社用車を買わずに、<br />
+            <span class="accent-underline">アルファードを運用する。</span>
+          </h1>
+
+          <p class="hero-lead">
+            稟議・手配・経理の負担を減らし、必要な期間だけ「役員車クラス」を確保。
+            空き状況はカレンダーで見える化。羽田・東京・神奈川に対応。
+          </p>
+
+          <ul class="benefits">
+            <li class="benefit-card">
+              <span class="benefit-kicker">Benefit 01</span>
+              <strong class="benefit-title">長期パッケージ</strong>
+              <span class="benefit-desc">1週間〜1年まで最適化</span>
+            </li>
+            <li class="benefit-card">
+              <span class="benefit-kicker">Benefit 02</span>
+              <strong class="benefit-title">空き状況を可視化</strong>
+              <span class="benefit-desc">「ある/ない」が即判断</span>
+            </li>
+            <li class="benefit-card">
+              <span class="benefit-kicker">Benefit 03</span>
+              <strong class="benefit-title">羽田・東京・神奈川</strong>
+              <span class="benefit-desc">受け渡しもスムーズ</span>
+            </li>
+          </ul>
+
+          <div class="cta-row">
+            <a class="btn btn-accent" href="./contact.html">見積もり依頼</a>
+            <a class="btn btn-ghost" href="#availability">空き状況を確認</a>
+          </div>
+
+          <div class="trust-row">
+            <div class="trust-item">
+              <span class="trust-label">契約</span>
+              <span class="trust-value">法人契約・請求書対応</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-label">運用</span>
+              <span class="trust-value">最短◯日で開始</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-media reveal" data-reveal-delay="120">
+          <!-- 画像は軽量化のため：実運用では自社撮影写真に差し替え推奨 -->
+          <img src="./image/exterior_01_01.jpg" alt="高級感のある車両イメージ" loading="eager" width="1200" height="800" />
+          <figcaption class="media-caption">※写真はイメージです。実車写真に差し替え可能</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =========================
+      2. “誰のため”のサービスか（ターゲット宣言）
+    ========================== -->
+    <section class="section section-alt" id="targets">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">総務・秘書・プロジェクト責任者のために。</h2>
+          <p class="section-lead">
+            役員移動や来客対応、繁忙期の一時増車など「失敗できない移動」を、購買・手配・経理の観点から整理して提供します。
+          </p>
+        </header>
+
+        <div class="grid-3 reveal" data-reveal-delay="80">
+          <article class="info-card">
+            <h3 class="card-title">総務ご担当者さま</h3>
+            <p class="card-desc">稟議・契約・請求処理をまとめて簡素化。社内説明に耐える情報設計。</p>
+          </article>
+          <article class="info-card">
+            <h3 class="card-title">秘書ご担当者さま</h3>
+            <p class="card-desc">直前の手配・変更を最小化。空き状況の可視化で「探す時間」を削減。</p>
+          </article>
+          <article class="info-card">
+            <h3 class="card-title">PJ責任者さま</h3>
+            <p class="card-desc">繁忙期の移動品質を担保。移動が止まらない＝意思決定が止まらない。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+      3. 課題→解決（Before/After）
+    ========================== -->
+    <section class="section" id="problems">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">法人運用がラクになる3つの理由</h2>
+          <p class="section-lead">稟議・手配・請求まで、必要な手続きを“整えて”提供します。</p>
+        </header>
+
+        <div class="before-after reveal" data-reveal-delay="80">
+          <div class="panel panel-before">
+            <h3 class="panel-title">Before</h3>
+            <ul class="checklist">
+              <li>稟議が進まない</li>
+              <li>空き確認が面倒</li>
+              <li>精算が大変</li>
+            </ul>
+          </div>
+
+          <div class="panel panel-after">
+            <h3 class="panel-title">After</h3>
+            <ul class="checklist checklist-accent">
+              <li><strong>定型プランで稟議短縮</strong></li>
+              <li><strong>空き状況を見える化</strong></li>
+              <li><strong>請求書で経理を一本化</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+      4. プラン提示（1週間/1ヶ月/半年/1年）
+      - 「1日単位○○円」も併記してお得感を可視化
+      ※金額はダミー。実数に差し替えください。
+    ========================== -->
+    <section class="section section-alt" id="plans">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">プラン（期間別）</h2>
+          <p class="section-lead">
+            長期ほど日割り単価が下がる設計。社内説明しやすい「期間×料金」の明快さを重視しています。
+          </p>
+        </header>
+
+        <div class="plan-grid reveal" data-reveal-delay="80">
+          <article class="plan-card">
+            <div class="plan-badge">人気</div>
+            <h3 class="plan-title">1週間プラン</h3>
+            <p class="plan-price">¥198,000 <span class="plan-tax">（税別）</span></p>
+            <p class="plan-unit">目安：<strong>¥28,285 / 日</strong></p>
+            <ul class="plan-points">
+              <li>短期出張・イベント対応に</li>
+              <li>初回導入のトライアルにも</li>
+              <li>請求書払い対応</li>
+            </ul>
+            <a class="btn btn-accent w-full" href="./contact.html">このプランで見積もる</a>
+          </article>
+
+          <article class="plan-card plan-featured">
+            <div class="plan-badge">おすすめ</div>
+            <h3 class="plan-title">1ヶ月プラン</h3>
+            <p class="plan-price">¥648,000 <span class="plan-tax">（税別）</span></p>
+            <p class="plan-unit">目安：<strong>¥21,600 / 日</strong></p>
+            <ul class="plan-points">
+              <li>繁忙期の増車に最適</li>
+              <li>毎週の手配を一括で</li>
+              <li>稟議の通りやすさ◎</li>
+            </ul>
+            <a class="btn btn-accent w-full" href="./contact.html">見積もり・空き確認</a>
+          </article>
+
+          <article class="plan-card">
+            <div class="plan-badge">長期</div>
+            <h3 class="plan-title">半年プラン</h3>
+            <p class="plan-price">¥3,480,000 <span class="plan-tax">（税別）</span></p>
+            <p class="plan-unit">目安：<strong>¥19,000 / 日</strong></p>
+            <ul class="plan-points">
+              <li>役員移動の安定運用</li>
+              <li>期間中の調整も柔軟</li>
+              <li>契約更新もスムーズ</li>
+            </ul>
+            <a class="btn btn-ghost w-full" href="./contact.html">相談して最適化する</a>
+          </article>
+
+          <article class="plan-card">
+            <div class="plan-badge">最安</div>
+            <h3 class="plan-title">1年プラン</h3>
+            <p class="plan-price">¥6,360,000 <span class="plan-tax">（税別）</span></p>
+            <p class="plan-unit">目安：<strong>¥17,420 / 日</strong></p>
+            <ul class="plan-points">
+              <li>購入不要で固定費化</li>
+              <li>年度計画に組み込みやすい</li>
+              <li>社内の合意形成を短縮</li>
+            </ul>
+            <a class="btn btn-ghost w-full" href="./contact.html">年間契約の相談</a>
+          </article>
+        </div>
+
+        <!-- 料金表（カード/テーブルの中間：見やすいスタイル） -->
+        <div class="table-wrap reveal" data-reveal-delay="120" aria-label="プラン比較表">
+          <table class="pricing-table">
+            <caption>プラン比較（例）</caption>
+            <thead>
+              <tr>
+                <th>項目</th>
+                <th>1週間</th>
+                <th>1ヶ月</th>
+                <th>半年</th>
+                <th>1年</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>日割り目安</th>
+                <td>¥28,285/日</td>
+                <td>¥21,600/日</td>
+                <td>¥19,000/日</td>
+                <td>¥17,420/日</td>
+              </tr>
+              <tr>
+                <th>おすすめ用途</th>
+                <td>短期出張</td>
+                <td>繁忙期増車</td>
+                <td>役員移動</td>
+                <td>年間運用</td>
+              </tr>
+              <tr>
+                <th>支払い</th>
+                <td colspan="4">請求書（法人）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+      5. 空き状況UI（Airbnb的）
+      - スクショ or デモで「便利」を理解
+      ※ここではデモUIをJSで動かす（ダミーデータ）
+    ========================== -->
+    <section class="section" id="availability">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">空き状況（デモ）</h2>
+          <p class="section-lead">
+            “探す”から“決める”へ。カレンダーで空きが見えると、社内調整が一気に進みます。
+          </p>
+        </header>
+
+        <div class="availability-card reveal" data-reveal-delay="80">
+          <div class="availability-head">
+            <div>
+              <h3 class="card-title">アルファード（法人運用枠）</h3>
+              <p class="muted">※デモ表示：実運用は管理画面/連携で更新可能</p>
+            </div>
+            <div class="availability-actions">
+              <button class="btn btn-ghost btn-sm" type="button" data-cal-prev>前月</button>
+              <button class="btn btn-ghost btn-sm" type="button" data-cal-today>今月</button>
+              <button class="btn btn-ghost btn-sm" type="button" data-cal-next>翌月</button>
+            </div>
+          </div>
+
+          <div class="calendar" data-calendar aria-label="空き状況カレンダー">
+            <!-- JSで生成 -->
+          </div>
+
+          <div class="calendar-legend">
+            <span class="legend-item"><span class="dot dot-ok"></span>空き</span>
+            <span class="legend-item"><span class="dot dot-ng"></span>満</span>
+            <span class="legend-item"><span class="dot dot-maybe"></span>調整中</span>
+          </div>
+
+          <div class="calendar-cta">
+            <a class="btn btn-accent" href="./contact.html">この日程で問い合わせる</a>
+            <a class="btn btn-ghost" href="#plans">プランを見る</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+      6. 利用シーン（法人の“使いどころ”）
+    ========================== -->
+    <section class="section section-alt" id="usecases">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">利用シーン</h2>
+          <p class="section-lead">「移動の質」が、そのまま企業の印象になります。</p>
+        </header>
+
+        <div class="grid-4 reveal" data-reveal-delay="80">
+          <article class="icon-card">
+            <h3 class="card-title">羽田出張</h3>
+            <p class="card-desc">フライトに合わせた移動計画。時間価値を守ります。</p>
+          </article>
+          <article class="icon-card">
+            <h3 class="card-title">来客対応</h3>
+            <p class="card-desc">車内の清潔感・静粛性で安心感を。</p>
+          </article>
+          <article class="icon-card">
+            <h3 class="card-title">役員移動</h3>
+            <p class="card-desc">会議準備・通話・休息に適した空間。</p>
+          </article>
+          <article class="icon-card">
+            <h3 class="card-title">繁忙期増車</h3>
+            <p class="card-desc">必要な期間だけ増やし、固定費を抑制。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+      7. 車両（アルファード固定）
+      - 清潔感、装備、荷物、静粛性（仕事が捗る）
+    ========================== -->
+    <section class="section" id="vehicle">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">車両（アルファード）</h2>
+          <p class="section-lead">移動時間を「業務時間」に変えるための環境を整えます。</p>
+        </header>
+
+        <div class="vehicle-split reveal" data-reveal-delay="80">
+          <figure class="vehicle-media parallax">
+            <img src="https://images.unsplash.com/photo-1542365887-1fa1c8e1f6a8?auto=format&fit=crop&w=1800&q=70"
+              alt="車内の高級感を想起させるイメージ（差し替え推奨）" loading="lazy" width="1200" height="800" />
+          </figure>
+
+          <div class="vehicle-info">
+            <div class="spec-grid">
+              <div class="spec">
+                <div class="spec-k">清潔感</div>
+                <div class="spec-v">点検・清掃の基準を明文化</div>
+              </div>
+              <div class="spec">
+                <div class="spec-k">装備</div>
+                <div class="spec-v">快適装備で移動の疲労を軽減</div>
+              </div>
+              <div class="spec">
+                <div class="spec-k">荷物</div>
+                <div class="spec-v">出張/来客の荷物にも対応</div>
+              </div>
+              <div class="spec">
+                <div class="spec-k">静粛性</div>
+                <div class="spec-v">通話・思考が途切れにくい</div>
+              </div>
+            </div>
+
+            <div class="note-box">
+              <h3 class="card-title">ポイント</h3>
+              <p class="card-desc">
+                「役員車クラス」を必要な期間だけ。購入や長期リースに伴う稟議の重さ・資産計上・管理負担を回避しつつ、
+                対外的な印象も担保します。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+      8. 受け渡し（羽田・東京・神奈川）
+    ========================== -->
+    <section class="section section-alt" id="handover">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">受け渡しエリア</h2>
+          <p class="section-lead">羽田・東京・神奈川を中心に、業務動線に合わせて設計可能です。</p>
+        </header>
+
+        <div class="grid-3 reveal" data-reveal-delay="80">
+          <article class="area-card">
+            <h3 class="card-title">羽田</h3>
+            <p class="card-desc">出張の起点に。時間の読みやすさを最優先。</p>
+          </article>
+          <article class="area-card">
+            <h3 class="card-title">東京</h3>
+            <p class="card-desc">来客・会食・会議の移動をスムーズに。</p>
+          </article>
+          <article class="area-card">
+            <h3 class="card-title">神奈川</h3>
+            <p class="card-desc">横浜・川崎方面の運用にも対応。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+      9. 補償・保険 / 事故時対応
+    ========================== -->
+    <section class="section" id="insurance">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">補償・保険 / 事故時対応</h2>
+          <p class="section-lead">想定外を「想定内」に。法人運用で不安が出やすい点を先回りします。</p>
+        </header>
+
+        <div class="grid-2 reveal" data-reveal-delay="80">
+          <article class="info-card">
+            <h3 class="card-title">補償設計</h3>
+            <p class="card-desc">補償範囲・免責・対応フローを明文化し、社内説明を容易にします。</p>
+          </article>
+          <article class="info-card">
+            <h3 class="card-title">事故時フロー</h3>
+            <p class="card-desc">連絡先、代替手配、報告に必要な情報をテンプレ化。初動を迷わせません。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+      10. 導入フロー
+      - 最短◯日で利用開始＋必要書類
+    ========================== -->
+    <section class="section section-alt" id="flow">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">導入フロー</h2>
+          <p class="section-lead">最短◯日で利用開始。必要書類と手順を整理してご案内します。</p>
+        </header>
+
+        <ol class="steps reveal" data-reveal-delay="80">
+          <li class="step">
+            <span class="step-no">01</span>
+            <div class="step-body">
+              <h3 class="step-title">お問い合わせ</h3>
+              <p class="step-desc">希望期間・受け渡しエリア・用途を共有ください。</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-no">02</span>
+            <div class="step-body">
+              <h3 class="step-title">空き確認・お見積り</h3>
+              <p class="step-desc">空き枠の提示と、最適なプランを提案します。</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-no">03</span>
+            <div class="step-body">
+              <h3 class="step-title">契約・必要書類</h3>
+              <p class="step-desc">法人契約書、請求先情報など。社内稟議用の資料も用意可能。</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-no">04</span>
+            <div class="step-body">
+              <h3 class="step-title">利用開始</h3>
+              <p class="step-desc">受け渡し・運用ルールを確認し、スムーズに開始します。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================
+      11. FAQ
+    ========================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title">FAQ</h2>
+          <p class="section-lead">よくある質問を先に解消し、検討を進めやすくします。</p>
+        </header>
+
+        <div class="faq reveal" data-reveal-delay="80">
+          <details class="faq-item">
+            <summary>車両の色は選べますか？</summary>
+            <p>車両の色は選べません。白か黒どちらかになります。</p>
+          </details>
+          <details class="faq-item">
+            <summary>喫煙は可能ですか？</summary>
+            <p>原則として禁煙運用を推奨しています（詳細は運用ルールで明文化）。</p>
+          </details>
+          <details class="faq-item">
+            <summary>チャイルドシートは用意できますか？</summary>
+            <p>手配可否・費用を含めて事前にご相談ください。</p>
+          </details>
+          <details class="faq-item">
+            <summary>延長はできますか？</summary>
+            <p>空き状況により可能です。延長希望が分かった時点で早めにご連絡ください。</p>
+          </details>
+          <details class="faq-item">
+            <summary>途中解約は可能ですか？</summary>
+            <p>契約条件により異なります。稟議・社内規程に合わせて設計可能です。</p>
+          </details>
+          <details class="faq-item">
+            <summary>アルファードのグレードは何になりますか</summary>
+            <p>
+              アルファードのグレードは「S“Cパッケージ”」になります。アルファードの「S“Cパッケージ”」は、スポーティなエアロボディを持ちつつ、上級グレード並みの豪華装備（エグゼクティブパワーシート、専用アルミホイール、充実の安全装備など）と、標準グレード「S」の価格の手頃さ・維持費のバランスを両立させた人気のグレードです。
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+      12. CTA（最後にもう一度）
+    ========================== -->
+    <section class="cta-final" aria-label="お問い合わせ誘導">
+      <div class="container reveal">
+        <div class="cta-final-inner">
+          <div>
+            <h2 class="cta-title">見積もり・空き確認は、1分で。</h2>
+            <p class="cta-desc">希望期間とエリアだけでもOK。社内稟議に必要な情報も整理して返答します。</p>
+          </div>
+          <div class="cta-buttons">
+            <a class="btn btn-accent" href="./contact.html">見積もり依頼</a>
+            <a class="btn btn-ghost" href="tel:0300000000">電話する</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+    Footer
+  ========================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-mini">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <div class="brand-name">◯◯株式会社</div>
+            <div class="muted">法人向けアルファード運用サービス</div>
+          </div>
+        </div>
+        <p class="muted footer-note">
+          ※本サイトはテンプレートです。文言・料金・規約・補償内容は実態に合わせて調整してください。
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="フッターナビ">
+        <a href="#top">トップ</a>
+        <a href="#plans">プラン</a>
+        <a href="#availability">空き状況</a>
+        <a href="./contact.html">お問い合わせ</a>
+      </nav>
+
+      <small class="copyright">© <span data-year></span> ◯◯株式会社</small>
+    </div>
+  </footer>
+
+  <!-- =========================
+    Mobile Sticky Footer（スマホ下部固定）
+    - 電話・見積もり
+  ========================== -->
+  <div class="sticky-footer" role="region" aria-label="固定フッターバー">
+    <a class="sticky-btn sticky-btn-call" href="tel:0300000000">
+      電話
+      <span class="sticky-sub">すぐ相談</span>
+    </a>
+    <a class="sticky-btn sticky-btn-quote" href="./contact.html">
+      見積もり
+      <span class="sticky-sub">空き確認</span>
+    </a>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+
+</html>

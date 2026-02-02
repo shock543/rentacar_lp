@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>お問い合わせ｜◯◯株式会社</title>
+  <meta name="description" content="法人向けアルファード運用サービスのお問い合わせ。見積もり・空き状況確認・契約相談はこちら。" />
+  <meta name="robots" content="index,follow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+
+  <!-- 構造化データ（ContactPage） -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"ContactPage",
+    "name":"お問い合わせ",
+    "url":"https://example.com/contact.html"
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="トップへ">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">◯◯株式会社</span>
+          <span class="brand-sub">Corporate Mobility</span>
+        </span>
+      </a>
+
+      <nav class="global-nav global-nav--simple" aria-label="グローバルナビゲーション">
+        <a class="btn btn-ghost btn-sm" href="./index.html">トップへ戻る</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- =========================
+      Contact Hero
+    ========================== -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-inner reveal">
+          <h1 class="page-title">お問い合わせ</h1>
+          <p class="page-lead">見積もり・空き状況・契約条件など、お気軽にご相談ください。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+      Contact Form
+      - 名前、メール、電話、問い合わせ内容
+      - 送信はダミー（JSでバリデーション＆送信成功UI）
+      - 実運用：フォーム送信先（API/メールフォーム）に接続
+    ========================== -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <form class="form-card reveal" id="contactForm" novalidate>
+            <div class="form-head">
+              <h2 class="section-title">フォーム</h2>
+              <p class="muted">* は必須項目です</p>
+            </div>
+
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">お名前 <span class="req">*</span></span>
+                <input type="text" name="name" autocomplete="name" required placeholder="例：山田 太郎" />
+                <span class="field-error" data-error-for="name"></span>
+              </label>
+
+              <label class="field">
+                <span class="field-label">メール <span class="req">*</span></span>
+                <input type="email" name="email" autocomplete="email" required placeholder="例：taro@example.com" />
+                <span class="field-error" data-error-for="email"></span>
+              </label>
+
+              <label class="field">
+                <span class="field-label">電話番号</span>
+                <input type="tel" name="tel" autocomplete="tel" placeholder="例：03-0000-0000" />
+                <span class="field-help">お急ぎの場合は電話番号の記載を推奨します。</span>
+              </label>
+
+              <label class="field field-full">
+                <span class="field-label">お問い合わせ内容 <span class="req">*</span></span>
+                <textarea name="message" rows="7" required placeholder="例：希望期間（1ヶ月）、受け渡し（羽田）、用途（来客対応）など"></textarea>
+                <span class="field-error" data-error-for="message"></span>
+              </label>
+
+              <label class="field field-full consent">
+                <input type="checkbox" name="consent" required />
+                <span>個人情報の取り扱いに同意します <span class="req">*</span></span>
+                <span class="field-error" data-error-for="consent"></span>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-accent" type="submit">送信する</button>
+              <a class="btn btn-ghost" href="./index.html">トップへ戻る</a>
+            </div>
+
+            <div class="form-result" id="formResult" role="status" aria-live="polite"></div>
+          </form>
+
+          <aside class="contact-aside reveal" data-reveal-delay="80">
+            <div class="aside-card">
+              <h2 class="aside-title">お急ぎの方</h2>
+              <p class="aside-desc">お電話でも承ります。受付時間などを明記すると安心感が高まります。</p>
+              <a class="btn btn-ghost w-full" href="tel:0300000000">電話する（03-0000-0000）</a>
+            </div>
+
+            <div class="aside-card">
+              <h2 class="aside-title">社内稟議向け</h2>
+              <ul class="aside-list">
+                <li>期間別の料金設計</li>
+                <li>補償・事故対応フロー</li>
+                <li>請求書・契約書の雛形</li>
+              </ul>
+              <p class="muted">必要に応じてPDFでの提示も可能です。</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small class="copyright">© <span data-year></span> ◯◯株式会社</small>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Footer -->
+  <div class="sticky-footer" role="region" aria-label="固定フッターバー">
+    <a class="sticky-btn sticky-btn-call" href="tel:0300000000">
+      電話
+      <span class="sticky-sub">すぐ相談</span>
+    </a>
+    <a class="sticky-btn sticky-btn-quote" href="./contact.html">
+      見積もり
+      <span class="sticky-sub">空き確認</span>
+    </a>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
